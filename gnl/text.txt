@@ -1,0 +1,5 @@
+this is a test doc
+with a variety of line lengths
+
+and newlines
+and eof
